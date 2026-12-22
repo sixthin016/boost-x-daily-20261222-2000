@@ -1,0 +1,1 @@
+{"description":"Four X posts quoting make.fun's newest posts, handed in as POSTS.json for the Boost X daily bounty.","engines":{"node":">=22.18"},"license":"MIT","name":"boost-x-daily-20261222-2000","private":true,"scripts":{"start":"node main.ts","test":"sh test_main.sh"},"type":"module","version":"1.0.0"}
